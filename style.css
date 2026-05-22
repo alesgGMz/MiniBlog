@@ -1,0 +1,100 @@
+/* ==========================================================================
+   1. SELECTOR UNIVERSAL (Requisito de la Parte 2, Punto 1)
+   ========================================================================== */
+* {
+    /* Cambia la fuente tipográfica de toda la página (Requisito Universal) */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Centra absolutamente todos los textos del blog (Requisito Universal) */
+    text-align: center;
+    /* Resetea los márgenes por defecto para tener control total del diseño */
+    margin: 0;
+    /* Resetea los espacios internos por defecto */
+    padding: 0;
+    /* Asegura que el tamaño de las cajas se calcule correctamente con el padding */
+    box-sizing: border-box;
+}
+
+/* Estilo de soporte para separar los elementos del fondo de la pantalla */
+body {
+    background-color: #f5f5f5; /* Color gris claro de fondo para que resalten las tarjetas */
+    padding: 40px 20px;       /* Espacio de colchón arriba, abajo y a los lados */
+}
+
+/* Espaciado del encabezado para separarlo de la primera tarjeta */
+header {
+    margin-bottom: 40px;
+}
+
+/* ==========================================================================
+   2. SELECTOR POR ETIQUETA (Requisito de la Parte 2, Punto 2)
+   ========================================================================== */
+h1 {
+    /* Cambia el color del título principal a un tono volcánico/terracota */
+    color: #d35400;
+    /* Ajusta el tamaño de la fuente para el título principal */
+    font-size: 2.5rem;
+    /* Espacio sutil entre el título y la frase corta */
+    margin-bottom: 10px;
+}
+
+/* Estilo estético para la frase corta del encabezado */
+header p {
+    color: #7f8c8d;
+    font-style: italic;
+}
+
+/* ==========================================================================
+   3. SELECTOR POR CLASE (Requisito de la Parte 2, Punto 3 y Modelo de Caja)
+   ========================================================================== */
+.post {
+    /* MODELO DE CAJA OBLIGATORIO (Requisito estricto del documento) */
+    width: 450px;          /* Define el ancho fijo de la tarjeta (Requisito de 'width') */
+    background: #ffffff;   /* Define el fondo blanco de la tarjeta (Requisito de 'fondo') */
+    border: 2px solid #e67e22; /* Define el contorno naranja de la tarjeta (Requisito de 'borde') */
+    padding: 20px;         /* Espacio interno entre el borde y el texto (Requisito de 'padding') */
+    
+    /* CENTRADO MANDATORIO */
+    margin: auto;          /* Centra perfectamente la tarjeta horizontalmente (Requisito de 'margin:auto') */
+
+    /* SEPARACIÓN DE TARJETAS */
+    margin-bottom: 40px;   /* Da espacio libre hacia abajo para que las tarjetas no se peguen */
+
+    /* PUNTO EXTRA (Requisito Opcional del documento) */
+    border-radius: 12px;   /* Suaviza las esquinas de la tarjeta con curvas */
+}
+
+/* Estilos internos para que las imágenes se adapten correctamente dentro de la clase .post */
+.post img {
+    width: 100%;           /* Obliga a la imagen a ocupar todo el ancho interior de la tarjeta */
+    height: auto;          /* Mantiene la proporción correcta de la foto para que no se deforme */
+    border-radius: 6px;    /* Curvatura sutil en las esquinas de la imagen */
+    margin-bottom: 15px;   /* Margen inferior para separarla del título h2 */
+}
+
+/* Estilos internos para los títulos h2 de cada artículo */
+.post h2 {
+    color: #2c3e50;
+    font-size: 1.4rem;
+    margin-bottom: 10px;   /* Separa el título del párrafo */
+}
+
+/* Estilos internos para los párrafos de texto de cada artículo */
+.post p {
+    color: #555555;
+    line-height: 1.6;      /* Espaciado interlineal para una lectura cómoda */
+    text-align: justify;   /* Distribuye el texto simétricamente de izquierda a derecha */
+}
+
+/* ==========================================================================
+   4. SELECTOR POR ID (Requisito de la Parte 2, Punto 4)
+   ========================================================================== */
+#footer {
+    /* Cambia el color del texto final a un tono plomo oscuro (Requisito de 'color') */
+    color: #2c3e50;
+    /* Modifica el tamaño de la fuente haciéndola más pequeña (Requisito de 'tamaño') */
+    font-size: 0.9rem;
+    /* Espacio superior para alejar el mensaje de la última tarjeta */
+    margin-top: 20px;
+    /* Estilo de texto en negrita para darle presencia al cierre */
+    font-weight: bold;
+}
